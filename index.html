@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#bfe6f3">
+  <meta name="description" content="下载小狗乐园 Android 安装包，或在 iPhone 浏览器中游玩并添加到主屏幕。">
+  <title>小狗乐园 · 下载与安装</title>
+  <style>
+    :root{color-scheme:light;--bg:#bfe6f3;--card:#fff8e8;--ink:#2d2a32;--accent:#ff9f5a;--muted:#665d56}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;background:linear-gradient(145deg,#bfe6f3,#f4e3fa 65%,#ffe4b9);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+    main{width:min(720px,calc(100% - 28px));margin:28px auto;padding:clamp(20px,5vw,40px);background:var(--card);border-radius:26px;box-shadow:0 12px 40px #483f3522}
+    header{text-align:center}
+    .mascot{font-size:64px;line-height:1.2}
+    h1{margin:8px 0;font-size:clamp(28px,6vw,42px)}
+    .subtitle{color:var(--muted);line-height:1.65}
+    .actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:26px 0}
+    .button{display:block;padding:15px 18px;border-radius:14px;background:var(--accent);color:#2d2a32;text-align:center;text-decoration:none;font-weight:750}
+    .button.secondary{background:#e8dfd0}
+    section{margin-top:20px;padding:18px;border:1px solid #e8dfd0;border-radius:16px}
+    h2{margin:0 0 8px;font-size:19px}
+    ol{margin:8px 0 0;padding-left:22px;line-height:1.7}
+    .note{font-size:13px;color:var(--muted);line-height:1.6}
+    footer{margin-top:22px;text-align:center;font-size:13px;color:var(--muted)}
+    @media(max-width:420px){main{margin:12px auto}.actions{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="mascot" aria-hidden="true">🐶</div>
+      <h1>小狗乐园</h1>
+      <p class="subtitle">探索世界、照顾伙伴、经营自己的小家园。选择适合你手机的打开方式。</p>
+    </header>
+    <div class="actions">
+      <a class="button" href="./downloads/PuppyParadise.apk" download="PuppyParadise.apk">Android 下载 APK</a>
+      <a class="button secondary" href="./game/">iPhone / 网页版开始游玩</a>
+    </div>
+    <section>
+      <h2>iPhone 添加到主屏幕</h2>
+      <ol>
+        <li>用 Safari 打开“iPhone / 网页版开始游玩”。</li>
+        <li>点 Safari 的“分享”按钮，再选“添加到主屏幕”。</li>
+        <li>点“添加”，之后就能像应用一样从主屏幕打开。</li>
+      </ol>
+      <p class="note">iPhone 不能安装 Android APK。此方式是网页应用（PWA），首次打开需要网络；需要通过 HTTPS 网站访问。</p>
+    </section>
+    <section>
+      <h2>Android 安装</h2>
+      <ol>
+        <li>下载 APK 文件并在 Android 手机上打开。</li>
+        <li>如果系统提示，允许浏览器或文件管理器安装此应用。</li>
+      </ol>
+      <p class="note">当前版本：1.2.4。此安装包使用测试签名，适合直接测试安装。</p>
+    </section>
+    <footer>开发者：高彤 · <a href="mailto:860735978@qq.com">860735978@qq.com</a></footer>
+  </main>
+</body>
+</html>
