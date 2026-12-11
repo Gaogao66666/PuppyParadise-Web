@@ -38,6 +38,15 @@ canvas{display:block;position:fixed;inset:0;width:100%;height:100%;touch-action:
 #start{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(20,30,40,.45);padding:12px}
 #start .box{background:var(--card);color:var(--ink);border-radius:20px;padding:20px;max-width:420px;width:100%;max-height:92vh;overflow:auto}
 #start h1{margin:0 0 4px;font-size:26px}#start p{margin:0 0 12px;font-size:13px;opacity:.8}
+#openIntro{width:100%;margin:4px 0 2px;background:#ffe1b9!important;color:#59412f!important}
+#introPage{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:16px;background:rgba(28,30,39,.62);touch-action:pan-y}
+#introPage[hidden]{display:none}
+#introPage .intro-card{width:min(560px,100%);max-height:90vh;overflow:auto;padding:20px 22px;background:var(--card);color:var(--ink);border:5px dotted #e7a36f;border-radius:28px;box-shadow:0 12px 42px rgba(0,0,0,.32);font-family:ui-rounded,"Arial Rounded MT Bold","Trebuchet MS","PingFang SC","Microsoft YaHei",sans-serif}
+#introPage h2{margin:8px 0 12px;text-align:center;font-size:24px;color:#b96c45}
+#introPage p{font-size:15px;line-height:1.85;margin:10px 0}
+.intro-paws{display:flex;justify-content:space-around;align-items:center;font-size:21px;letter-spacing:2px;color:#ba7954}
+#introPage .intro-mail{color:#ab603e;font-weight:700}
+#introClose{display:block;width:100%;margin-top:14px;padding:12px;border:0;border-radius:15px;background:var(--acc);color:#2d2a32;font:inherit;font-size:15px;font-weight:700}
 #start label{display:block;font-size:13px;margin:10px 0 4px}
 .br{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.br button.on,.choice button.on,.world-grid button.on,#start button.on{background:var(--acc);color:#2d2a32}
 .choice{display:grid;grid-template-columns:repeat(2,1fr);gap:7px}.world-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:7px}.choice button,.world-grid button{border:2px solid var(--bar);border-radius:11px;background:var(--card);color:var(--ink);font:inherit;padding:9px 5px;cursor:pointer}.world-grid button{font-size:13px}.world-grid small{display:block;font-size:10px;opacity:.75;margin-top:3px}
@@ -73,7 +82,8 @@ canvas{display:block;position:fixed;inset:0;width:100%;height:100%;touch-action:
 <div id="joy"><i></i></div>
 <div id="btns"><button data-k="jump">跳跃</button><button data-k="bark">攻击</button><button data-k="act">互动(E)</button><button data-k="eat">吃(Q)</button><button data-k="use">使用工具</button><button data-k="tool">工具:斧</button><button data-k="fire">营火</button><button data-k="house">建造/升级</button><button data-k="cook">烹饪</button><button data-k="till">耕地</button><button data-k="garden">花园种植</button><button data-k="clothes">制作衣服</button><button data-k="fam">组建家庭</button><button data-k="care">伙伴:跟随</button><button data-k="exit">退出/存档</button></div>
 <div id="exitMenu" role="dialog" aria-modal="true" aria-label="退出游戏" hidden><div class="box"><h2>离开小狗乐园</h2><p>当前冒险将自动保存并退出。</p><button id="exitSave">存档并退出</button></div></div>
-<div id="start"><div class="box"><h1>小狗乐园</h1><p style="font-size:12px;margin:6px 0;color:#78624a">开发者：高彤 · 联系邮箱：<a href="mailto:860735978@qq.com" style="color:inherit">860735978@qq.com</a></p><p>挑选伙伴、主人和世界，开始一段轻松的小小冒险。</p>
+<div id="introPage" role="dialog" aria-modal="true" aria-labelledby="introTitle" hidden><article class="intro-card"><div class="intro-paws" aria-hidden="true"><span>🐾</span><span>🐶</span><span>🦴</span><span>🐾</span><span>🐕</span></div><h2 id="introTitle">欢迎来到小狗乐园</h2><p>本小游戏由作者高彤全权开发，灵感来自家养的屎黄色小狗汤圆。汤圆调皮可爱、破坏性极强，不过随着慢慢长大，已经变得成熟稳重起来。</p><p>游戏涵盖五个小世界和大部分小狗品种。你可以给自己简单换装、给小狗取名，然后一起去各个世界冒险；小狗还可以和陌生小狗互动、成为朋友并组建家庭。</p><p>游戏过程中如果遇到任何 bug，欢迎通过 QQ 邮箱联系我，我会尽快修复。后续有空也会继续优化细节、发布更新版本。</p><p>联系邮箱：<a class="intro-mail" href="mailto:860735978@qq.com">860735978@qq.com</a></p><div class="intro-paws" aria-hidden="true"><span>🐕</span><span>🐾</span><span>🐶</span><span>🦴</span><span>🐾</span></div><button id="introClose" type="button">返回游戏首页</button></article></div>
+<div id="start"><div class="box"><h1>小狗乐园</h1><p style="font-size:12px;margin:6px 0;color:#78624a">开发者：高彤 · 联系邮箱：<a href="mailto:860735978@qq.com" style="color:inherit">860735978@qq.com</a></p><p>挑选伙伴、主人和世界，开始一段轻松的小小冒险。</p><button id="openIntro" type="button">🐾 游戏介绍</button>
 <label>探索世界</label><div class="world-grid" id="worlds"></div>
 <label>主人</label><div class="choice" id="gender"><button type="button" data-gender="female" class="on">👧 女生</button><button type="button" data-gender="male">👦 男生</button></div>
 <label>小狗品种</label><div class="br" id="br"></div>
@@ -326,6 +336,7 @@ const worldEl=$('#worlds');for(const k of WORLD_CHOICES){const b=document.create
 $('#gender').addEventListener('click',e=>{const b=e.target.closest('button[data-gender]');if(!b)return;selectedGender=b.dataset.gender;$('#gender').querySelectorAll('button').forEach(x=>{const selected=x===b;x.classList.toggle('on',selected);x.setAttribute('aria-pressed',selected?'true':'false')})});
 const brEl=$('#br');for(const k in BR){const b=document.createElement('button');b.type='button';b.textContent=BR[k].n;b.setAttribute('aria-pressed',k===sel?'true':'false');b.onclick=()=>{sel=k;brEl.querySelectorAll('button').forEach(x=>{const selected=x===b;x.classList.toggle('on',selected);x.setAttribute('aria-pressed',selected?'true':'false')});S.breed=k};brEl.append(b);if(k==sel)b.classList.add('on')}
 const fill=(id,a)=>{$(id).innerHTML=a.map((n,i)=>`<option value=${i}>${n}</option>`).join('')};fill('#oh',HN);fill('#oc',CN);fill('#oo',ON);
+const introPage=$('#introPage'),closeIntro=()=>{introPage.hidden=true;$('#openIntro').focus()};$('#openIntro').addEventListener('click',()=>{introPage.hidden=false;$('#introClose').focus()});$('#introClose').addEventListener('click',closeIntro);introPage.addEventListener('click',e=>{if(e.target===introPage)closeIntro()});addEventListener('keydown',e=>{if(e.key==='Escape'&&!introPage.hidden)closeIntro()});
 $('#dogName').addEventListener('input',()=>{if(S&&!play)S.dogName=$('#dogName').value.trim().slice(0,14)||'团子'});
 $('#gender').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.gender===selectedGender?'true':'false'));
 $('#worlds').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.world===selectedWorld?'true':'false'));
