@@ -1,0 +1,26 @@
+{
+  "id": "./index.html",
+  "name": "小狗乐园",
+  "short_name": "小狗乐园",
+  "description": "探索、建造、种植并照顾小狗伙伴。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#bfe6f3",
+  "theme_color": "#bfe6f3",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
